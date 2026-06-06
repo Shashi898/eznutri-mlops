@@ -1,0 +1,30 @@
+# Models — too large for git (managed by MLOps pipeline)
+models/versions/
+models/current/
+
+# MLflow experiment data
+mlflow_runs/
+
+# Dataset — managed locally, never committed
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+venv/
+
+# Logs — large files
+logs/
+
+# Secrets
+.env
+*.key
+
+# Keep these
+!models/.gitkeep
+!dataset/README.md
+!logs/.gitkeep
+!mlflow_runs/.gitkeep
